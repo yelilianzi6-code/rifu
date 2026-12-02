@@ -167,10 +167,41 @@ function starsHtml(rating) {
   return `<span class="stars">${"★".repeat(n)}<span class="stars-off">${"☆".repeat(7 - n)}</span></span>`;
 }
 
+let reviewsData = [];
+let reviewsSort = "rating";
+
 function renderReviews(reviews) {
-  const sorted = [...reviews].sort((a, b) => (b.rating || 0) - (a.rating || 0));
+  reviewsData = reviews || [];
   const grid = document.getElementById("reviews");
   if (!grid) return;
+
+  // 绑定排序切换（只绑定一次）
+  const sortBar = document.getElementById("review-sort");
+  if (sortBar && !sortBar._bound) {
+    sortBar._bound = true;
+    sortBar.querySelectorAll(".sort-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        sortBar.querySelectorAll(".sort-btn").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        reviewsSort = btn.dataset.sort;
+        applyReviews();
+      });
+    });
+  }
+
+  applyReviews();
+}
+
+function applyReviews() {
+  const grid = document.getElementById("reviews");
+  const sorted = [...reviewsData].sort((a, b) => {
+    if (reviewsSort === "date") {
+      // 播出越新越靠上（按年份倒序），同一年内再按评分倒序
+      const y = String(b.year || "").localeCompare(String(a.year || ""));
+      if (y !== 0) return y;
+    }
+    return (b.rating || 0) - (a.rating || 0);
+  });
   const cnt = document.getElementById("count");
   if (cnt) cnt.textContent = "共 " + sorted.length + " 部";
   if (!sorted.length) {

@@ -79,6 +79,30 @@ main { max-width: 720px; margin: 0 auto; padding: 16px 16px 48px; }
   border-left: 4px solid var(--accent);
 }
 
+/* 排序切换 */
+.sort-bar {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+.sort-btn {
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--muted);
+  font-size: 13px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+.sort-btn:hover { color: var(--ink); background: #f3f4f6; }
+.sort-btn.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+  font-weight: 600;
+}
+
 /* 首页轮播（竖版海报，居中） */
 .carousel {
   position: relative;
