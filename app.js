@@ -196,8 +196,8 @@ function applyReviews() {
   const grid = document.getElementById("reviews");
   const sorted = [...reviewsData].sort((a, b) => {
     if (reviewsSort === "date") {
-      // 播出越新越靠上（按年份倒序，纯时间，不掺评分）
-      return String(b.year || "").localeCompare(String(a.year || ""));
+      // 播出越新越靠上（按首播日期倒序，纯时间，不掺评分）
+      return String(b.date || b.year || "").localeCompare(String(a.date || a.year || ""));
     }
     return (b.rating || 0) - (a.rating || 0);
   });
