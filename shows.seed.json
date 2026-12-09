@@ -156,6 +156,47 @@
       "tmdb_id": 343841,
       "cast": "沢村玲 × 鬼倉龍大",
       "source": "https://www.mbs.jp/sondaki/"
+    },
+    {
+      "name": "睨めば恋",
+      "jp_name": "睨めば恋",
+      "type": "tv",
+      "status": "upcoming",
+      "platform": "ABCテレビ",
+      "air_day": "周日",
+      "air_time": "凌晨1:00",
+      "time_note": "2027年1月23日起 · 每周日凌晨1:00（土曜深夜）",
+      "poster": "/eUJVUNmYMkr3weLHJjEpBkd4Dj4.jpg",
+      "tmdb_id": 345148,
+      "source": "https://thetv.jp/news/detail/1465368/"
+    },
+    {
+      "name": "吵闹的室友",
+      "jp_name": "ノイジールームメイト",
+      "type": "tv",
+      "status": "upcoming",
+      "platform": "ABCテレビ",
+      "air_day": "周一",
+      "air_time": "凌晨0:10",
+      "time_note": "2027年1月24日起 · 每周一凌晨0:10（日曜深夜）",
+      "poster": "/lEk64EP43bFL3JP2kuWdy2oB3hd.jpg",
+      "tmdb_id": 344262,
+      "cast": "山本龍人 × 小方蒼介",
+      "source": "https://thetv.jp/news/detail/1465162/"
+    },
+    {
+      "name": "美丽之事",
+      "jp_name": "美しいこと",
+      "type": "tv",
+      "status": "upcoming",
+      "platform": "BS11 / FOD",
+      "air_day": "周六",
+      "air_time": "凌晨1:00",
+      "time_note": "2027年1月8日起 · 每周六凌晨1:00（金曜深夜）",
+      "poster": "/hB3dn0B9o7lyiGmGZtUgacftdEE.jpg",
+      "tmdb_id": 344921,
+      "cast": "小野寺晃良 × 近藤頌利",
+      "source": "https://www.tvguide.or.jp/news/news-5510756/"
     }
   ],
   "news": []
